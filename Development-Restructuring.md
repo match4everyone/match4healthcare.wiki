@@ -9,3 +9,5 @@ Idea behind apps: [Django Reusable Apps Doc](https://django-reusable-app-docs.re
 Tips from Door-Dash: [Medium](https://medium.com/@DoorDash/tips-for-building-high-quality-django-apps-at-scale-a5a25917b2b5)
 
 Another huge project with Django: [sentry](https://github.com/getsentry/sentry)
+
+Some pointers on what to avoid [Django top 10 mistaktes](https://www.toptal.com/django/django-top-10-mistakes)
