@@ -14,6 +14,7 @@ Learnings from there:
 * html templates are together ordered in (sub)directories
 * models are in one folder, each one receives a single file, with Choices etc joined to classes
 * they use class based views and not function based vies like we do. Each is in its own file in the "web" folder, whereafter all of them are called in a single huge url.py file and binded to the required url.
+* they also use celery and have some nice system checks in place for that
 
 
 Some pointers on what to avoid [Django top 10 mistaktes](https://www.toptal.com/django/django-top-10-mistakes)
