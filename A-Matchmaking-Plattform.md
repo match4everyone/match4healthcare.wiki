@@ -1,12 +1,13 @@
 # Matchmaking in general
 
 ## Examples
-### one way search
-* goods to customers [ebay](ebay.de)
-* job postings [linked in](linkedin.de)
-
 ### both way search
 * buisness 2 buisness [how to create a b2b plattform](https://justcoded.com/blog/5-tips-to-create-a-b2b-matchmaking-platform/)
+* alle anderen wirvsvirus matcher
+### one way search
+(further away from our use case, but inspiring)
+* goods to customers [ebay](ebay.de)
+* job postings [linked in](linkedin.de)
 
 ## Possible Aspects of such a system
 * registration and login page
