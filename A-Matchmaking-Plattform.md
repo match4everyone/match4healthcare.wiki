@@ -4,7 +4,11 @@
 ### both way search
 *supporter/institution duality*
 * startup to investor [venturate](http://www.venturate.com/)
-* viele anderen wirvsvirus matcher
+* helfer 2 rentner (viele anderen wirvsvirus matcher)
+* host 2 hotel (airbnb, booking)
+* fahrender 2 fahrer (uber)
+
+ein ganzes [Buch zum Thema matchmaking plattforms](https://www.amazon.de/Matchmakers-New-Economics-Multisided-Platforms/dp/1633691721)
 
 *match same item to each other*
 * buisness 2 buisness [how to create a b2b plattform](https://justcoded.com/blog/5-tips-to-create-a-b2b-matchmaking-platform/)
