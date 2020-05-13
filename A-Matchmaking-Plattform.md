@@ -15,6 +15,6 @@
 * filtered search and connection: predefined filters, tags, roles, activity history
 * map and location management: Google Maps or similar;
 * notification system: reminders, follow-ups, etc.
-(inspiration from here)[https://justcoded.com/blog/5-tips-to-create-a-b2b-matchmaking-platform/]
+[inspiration from here](https://justcoded.com/blog/5-tips-to-create-a-b2b-matchmaking-platform/)
 * extended admin panel functionality: contact merge, editing, archiving;
 
