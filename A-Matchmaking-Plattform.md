@@ -29,3 +29,16 @@ ein ganzes [Buch zum Thema matchmaking plattforms](https://www.amazon.de/Matchma
 [inspiration from here](https://justcoded.com/blog/5-tips-to-create-a-b2b-matchmaking-platform/)
 * extended admin panel functionality: contact merge, editing, archiving;
 
+# A vision for us
+*use-case*
+- Notfälle (?)
+- 2 unterschiedliche/gleiche Parteien?
+- simple lokale matchingprobleme
+
+*Functional*
+* erlaubt admin supervision mit user management und approvment
+* filtering so uneingeschränkt wie möglich halten
+
+*Non-functional*
+* very simple to set up
+* datensparsam
