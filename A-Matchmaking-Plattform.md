@@ -2,8 +2,13 @@
 
 ## Examples
 ### both way search
+*supporter/institution duality*
+* startup to investor [venturate](http://www.venturate.com/)
+* viele anderen wirvsvirus matcher
+*match same item to each other*
 * buisness 2 buisness [how to create a b2b plattform](https://justcoded.com/blog/5-tips-to-create-a-b2b-matchmaking-platform/)
-* alle anderen wirvsvirus matcher
+* tinder und co.
+
 ### one way search
 (further away from our use case, but inspiring)
 * goods to customers [ebay](ebay.de)
